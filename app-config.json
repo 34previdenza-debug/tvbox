@@ -1,0 +1,149 @@
+{
+ "spider": "",
+ "sites": [
+  {
+   "key": "T0",
+   "name": "红牛采集",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T1",
+   "name": "影视 360",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T2",
+   "name": "360资源ZZ",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T3",
+   "name": "金鹰资源",
+   "api": "https://jyzyapi.com/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T4",
+   "name": "爱坤影视",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T5",
+   "name": "IK",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T6",
+   "name": "百度资源",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T7",
+   "name": "采集视频3",
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T8",
+   "name": "影视 魔都",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "T9",
+   "name": "乐播 采集",
+   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "",
+   "quick": 0
+  },
+  {
+   "key": "T10",
+   "name": "155 采集",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "",
+   "quick": 0
+  },
+  {
+   "key": "T11",
+   "name": "森林 采集",
+   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "",
+   "quick": 0
+  }
+ ],
+ "lives": [
+  {
+   "name": "中文直播",
+   "type": 0,
+   "url": "https://raw.githubusercontent.com/claudioguo/static-assets-cdn/main/live-cn.m3u8",
+   "group": "all",
+   "epg": ""
+  },
+  {
+   "name": "意大利台",
+   "type": 0,
+   "url": "https://iptv-org.github.io/iptv/countries/it.m3u",
+   "group": "all",
+   "epg": ""
+  },
+  {
+   "name": "欧洲综合",
+   "type": 0,
+   "url": "https://iptv-org.github.io/iptv/regions/eur.m3u",
+   "group": "all",
+   "epg": ""
+  }
+ ],
+ "parses": []
+}
