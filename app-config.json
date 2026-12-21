@@ -2,9 +2,9 @@
  "spider": "",
  "sites": [
   {
-   "key": "红牛采集0",
-   "name": "红牛采集",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "key": "360资源2",
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod",
    "type": 1,
    "filterable": 0,
    "spider": "",
@@ -15,16 +15,6 @@
    "key": "影视3601",
    "name": "影视  360",
    "api": "https://360zy.com/api.php/provide/vod/",
-   "type": 1,
-   "filterable": 0,
-   "spider": "",
-   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
-   "quick": 0
-  },
-  {
-   "key": "360资源2",
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod",
    "type": 1,
    "filterable": 0,
    "spider": "",
@@ -302,16 +292,6 @@
    "quick": 0
   },
   {
-   "key": "影视非凡30",
-   "name": "影视  非凡",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "type": 1,
-   "filterable": 0,
-   "spider": "",
-   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
-   "quick": 0
-  },
-  {
    "key": "影视魔都31",
    "name": "影视  魔都",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
@@ -549,6 +529,116 @@
    "filterable": 0,
    "spider": "",
    "exclude": "",
+   "quick": 0
+  },
+  {
+   "key": "无尽资源53",
+   "name": "无尽资源",
+   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "天涯资源54",
+   "name": "天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "茅台资源55",
+   "name": "茅台资源",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "最大资源56",
+   "name": "最大资源",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "魔都资源257",
+   "name": "魔都资源2",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "金鹰点播58",
+   "name": "金鹰点播",
+   "api": "https://jinyingzy.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "爱奇艺资源59",
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "樱花资源60",
+   "name": "樱花资源",
+   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "大地资源61",
+   "name": "大地资源",
+   "api": "https://dadiapi.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "索尼资源62",
+   "name": "索尼资源",
+   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
+   "quick": 0
+  },
+  {
+   "key": "优质资源63",
+   "name": "优质资源",
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "type": 1,
+   "filterable": 0,
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条|短剧|爽剧|总裁|仙侠|穿越|重生|民国|脑洞|漫剧|预告|体育|足球|篮球|台球|赛事",
    "quick": 0
   }
  ],
